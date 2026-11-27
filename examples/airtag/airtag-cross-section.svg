@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 380" font-family="-apple-system, 'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="13">
+  <rect width="940" height="380" fill="#fbfaf7"/>
+  <text x="470" y="28" text-anchor="middle" font-size="16" font-weight="600" fill="#222">AirTag（第1世代）断面の推定図 — 直径 31.9 mm × 厚さ 8.0 mm</text>
+
+  <!-- 外形 -->
+  <rect x="195" y="110" width="510" height="128" rx="64" fill="#ffffff" stroke="#333" stroke-width="3"/>
+  <!-- ⑩ ステンレス電池カバー（下側） -->
+  <path d="M 215 215 Q 225 236 259 238 L 641 238 Q 675 236 685 215" fill="none" stroke="#8a8f98" stroke-width="7" stroke-linecap="round"/>
+  <!-- ① 樹脂シェル内面 -->
+  <path d="M 212 150 Q 225 126 259 126 L 641 126 Q 675 126 688 150" fill="none" stroke="#b9bdc4" stroke-width="1.5"/>
+
+  <!-- ⑧ 電池 -->
+  <rect x="290" y="176" width="320" height="51" rx="5" fill="#d9dde3" stroke="#555" stroke-width="1.5"/>
+  <text x="450" y="206" text-anchor="middle" fill="#333">CR2032（φ20 × 3.2 mm）</text>
+
+  <!-- ⑦ 電池トレイ -->
+  <rect x="270" y="162" width="360" height="10" fill="#f1e7c9" stroke="#9a8440" stroke-dasharray="6 4"/>
+
+  <!-- ⑥ 基板（ドーナツ形） -->
+  <rect x="280" y="150" width="128" height="8" fill="#3f8f5a" stroke="#22553a"/>
+  <rect x="492" y="150" width="128" height="8" fill="#3f8f5a" stroke="#22553a"/>
+  <!-- ④ U1 / ⑤ nRF -->
+  <rect x="305" y="138" width="50" height="12" fill="#444" stroke="#111"/>
+  <rect x="530" y="140" width="35" height="10" fill="#444" stroke="#111"/>
+
+  <!-- ② ボイスコイル（リングの断面） -->
+  <rect x="415" y="126" width="10" height="26" fill="#c9792b" stroke="#7a4513"/>
+  <rect x="475" y="126" width="10" height="26" fill="#c9792b" stroke="#7a4513"/>
+  <!-- ③ 磁石 -->
+  <rect x="430" y="134" width="40" height="28" fill="#7d8aa8" stroke="#3b4563"/>
+
+  <!-- ⑪ アンテナ（推定） -->
+  <path d="M 228 150 Q 240 134 275 133" fill="none" stroke="#b0543c" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <path d="M 672 150 Q 660 134 625 133" fill="none" stroke="#b0543c" stroke-width="2.5" stroke-dasharray="6 4"/>
+
+  <!-- ⑨ パッキン -->
+  <circle cx="262" cy="205" r="6" fill="#222" stroke="#222" stroke-dasharray="3 2"/>
+  <circle cx="638" cy="205" r="6" fill="#222" stroke="#222" stroke-dasharray="3 2"/>
+
+  <!-- 引き出し線 -->
+  <g stroke="#666" stroke-width="1" fill="none">
+    <path d="M 250 76 L 262 116"/>
+    <path d="M 420 76 L 420 126"/>
+    <path d="M 585 76 L 462 138"/>
+    <path d="M 715 96 L 652 136"/>
+    <path d="M 184 131 L 305 143"/>
+    <path d="M 184 156 L 280 154"/>
+    <path d="M 184 201 L 290 201"/>
+    <path d="M 712 131 L 565 144"/>
+    <path d="M 712 166 L 630 167"/>
+    <path d="M 712 201 L 645 205"/>
+    <path d="M 450 276 L 450 242"/>
+  </g>
+
+  <!-- ラベル -->
+  <g fill="#222">
+    <text x="250" y="70" text-anchor="middle">① 樹脂シェル（振動板を兼ねる）✅</text>
+    <text x="420" y="52" text-anchor="middle">② ボイスコイル ✅</text>
+    <text x="590" y="70" text-anchor="middle">③ 磁石 🟢</text>
+    <text x="720" y="96">⑪ アンテナ群 🟡</text>
+    <text x="180" y="135" text-anchor="end">④ U1（UWB）✅</text>
+    <text x="180" y="160" text-anchor="end">⑥ ドーナツ形基板 ✅</text>
+    <text x="180" y="205" text-anchor="end">⑧ コイン電池 ✅</text>
+    <text x="716" y="135">⑤ nRF52832（BLE＋NFC）✅</text>
+    <text x="716" y="170">⑦ 電池トレイ・接点 🟡</text>
+    <text x="716" y="205">⑨ パッキン 🟢</text>
+    <text x="450" y="292" text-anchor="middle">⑩ ステンレス製電池カバー（回して外す）✅</text>
+  </g>
+
+  <!-- スケールバー: 16px = 1mm -->
+  <g stroke="#333" stroke-width="2">
+    <path d="M 60 330 L 220 330 M 60 324 L 60 336 M 220 324 L 220 336"/>
+  </g>
+  <text x="140" y="352" text-anchor="middle" fill="#333">10 mm</text>
+
+  <!-- 凡例 -->
+  <g fill="#444" font-size="12">
+    <path d="M 330 330 L 370 330" stroke="#333" stroke-width="2"/>
+    <text x="378" y="334">実線 = ✅確認済 / 🟢強い推定</text>
+    <path d="M 580 330 L 620 330" stroke="#333" stroke-width="2" stroke-dasharray="6 4"/>
+    <text x="628" y="334">破線 = 🟡推定</text>
+    <text x="330" y="356">※ 部品の存在は公開情報に基づくが、位置・寸法は模式的に描いた推定</text>
+  </g>
+</svg>
