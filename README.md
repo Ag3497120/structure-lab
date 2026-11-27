@@ -56,9 +56,18 @@ Ask in natural language, with or without a photo:
 - "Draw a cross-section of a typical electric kettle."
 - "How is the Joy-Con built internally? L3 detail, please."
 
-## Example
+## Examples
 
-[`examples/airtag/`](examples/airtag/) contains a full L2 run on the first-generation Apple AirTag: [the report](examples/airtag/airtag-structure-report.md) and [the cross-section](examples/airtag/airtag-cross-section.svg). Component positions and dimensions in the diagram are schematic estimates, not measurements.
+Both are full L2 runs made from public information only, with no photo supplied. Component positions and dimensions in the diagrams are schematic estimates, not measurements.
+
+| Subject | Report | Diagram |
+|---|---|---|
+| Apple AirTag (1st generation) | [report](examples/airtag/airtag-structure-report.md) | [cross-section](examples/airtag/airtag-cross-section.svg) |
+| XREAL Aura (glasses + compute puck) | [report](examples/xreal-aura/xreal-aura-structure-report.md) | [three-view diagram](examples/xreal-aura/xreal-aura-structure.svg) |
+
+The XREAL Aura run shows how far the skill gets when no teardown exists: every component is confirmed from the official spec sheet, while placement is inferred and labelled as such. It also derives conclusions from the numbers, such as a two-cell series battery from 34.84 Wh ÷ 4.455 Ah = 7.82 V.
+
+![Estimated structure of the XREAL Aura](examples/xreal-aura/xreal-aura-structure.svg)
 
 ## Repository layout
 
@@ -66,7 +75,7 @@ Ask in natural language, with or without a photo:
 SKILL.md                        Workflow, confidence labels, lightweight mode, safety limits
 references/domain-guides.md     Typical structures and outside-to-inside clues for 7 domains
 references/output-templates.md  Report templates and diagram rules (SVG / Mermaid / ASCII)
-examples/airtag/                Sample output
+examples/                       Sample outputs (AirTag, XREAL Aura)
 ```
 
 ## Limits

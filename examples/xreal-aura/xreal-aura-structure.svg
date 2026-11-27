@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 750" font-family="-apple-system, 'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="13">
+  <defs>
+    <marker id="ah-o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#e07b1a"/></marker>
+    <marker id="ah-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#777"/></marker>
+  </defs>
+  <rect width="1100" height="750" fill="#fbfaf7"/>
+  <text x="550" y="28" text-anchor="middle" font-size="17" font-weight="600" fill="#222">XREAL Aura 内部構造の推定図（グラス 95 g ＋ コンピュートパック 265 g）</text>
+  <path d="M20 365 L1080 365 M540 365 L540 712" stroke="#ddd8cc" stroke-width="1"/>
+
+  <!-- ================= A: グラス上面図 ================= -->
+  <text x="20" y="58" font-weight="600" fill="#222">A. グラスを上から見た配置</text>
+  <text x="335" y="76" text-anchor="end" fill="#888" font-size="12">↑ 前方</text>
+
+  <!-- フレーム -->
+  <rect x="350" y="90" width="400" height="40" rx="8" fill="#fff" stroke="#333" stroke-width="2.5"/>
+  <rect x="350" y="130" width="20" height="200" rx="4" fill="#fff" stroke="#333" stroke-width="2.5"/>
+  <rect x="730" y="130" width="20" height="200" rx="4" fill="#fff" stroke="#333" stroke-width="2.5"/>
+
+  <!-- ① 表示モジュール -->
+  <rect x="410" y="96" width="100" height="28" fill="#dfeaf5" stroke="#357"/>
+  <rect x="590" y="96" width="100" height="28" fill="#dfeaf5" stroke="#357"/>
+  <!-- ② 調光層 -->
+  <path d="M410 92 L510 92 M590 92 L690 92" stroke="#5b7fd1" stroke-width="3.5"/>
+  <!-- ③ トラッキングカメラ -->
+  <circle cx="365" cy="110" r="7" fill="#444" stroke="#111"/>
+  <circle cx="735" cy="110" r="7" fill="#444" stroke="#111"/>
+  <!-- ④ RGBカメラ + LED -->
+  <circle cx="550" cy="100" r="6" fill="#444" stroke="#111" stroke-dasharray="3 2"/>
+  <circle cx="568" cy="100" r="3" fill="#e2b93b" stroke="#8a6d10"/>
+  <!-- ⑤ IMU -->
+  <rect x="540" y="111" width="20" height="12" fill="#b7a3d6" stroke="#5a438a" stroke-dasharray="4 3"/>
+  <!-- ⑦ X1S + 基板 -->
+  <rect x="732" y="150" width="16" height="65" fill="#3f8f5a" stroke="#22553a" stroke-dasharray="6 4"/>
+  <!-- ⑥ スピーカー -->
+  <rect x="352" y="250" width="16" height="40" fill="#c9792b" stroke="#7a4513"/>
+  <rect x="732" y="250" width="16" height="40" fill="#c9792b" stroke="#7a4513"/>
+  <!-- ⑧ ヒンジ -->
+  <circle cx="360" cy="139" r="4" fill="#999" stroke="#333"/>
+  <circle cx="740" cy="139" r="4" fill="#999" stroke="#333"/>
+  <!-- ⑨ マイク -->
+  <g fill="#b0543c">
+    <circle cx="390" cy="126" r="2.8"/><circle cx="710" cy="126" r="2.8"/>
+    <circle cx="360" cy="235" r="2.8"/><circle cx="740" cy="235" r="2.8"/>
+  </g>
+  <!-- ⑩ USB-C -->
+  <rect x="353" y="315" width="14" height="15" fill="#d9dde3" stroke="#555" stroke-dasharray="4 3"/>
+  <path d="M360 332 L360 352" stroke="#555" stroke-width="3"/>
+  <text x="372" y="353" fill="#555" font-size="12">USB-C ケーブル → パックへ</text>
+
+  <!-- A 引き出し線 -->
+  <g stroke="#666" stroke-width="1" fill="none">
+    <path d="M338 104 L357 108"/>
+    <path d="M338 158 L356 141"/>
+    <path d="M338 232 L356 235"/>
+    <path d="M338 270 L352 270"/>
+    <path d="M338 320 L353 322"/>
+    <path d="M762 96 L690 92"/>
+    <path d="M762 182 L748 182"/>
+    <path d="M500 163 L462 125"/>
+    <path d="M600 163 L638 125"/>
+    <path d="M550 82 L550 93"/>
+    <path d="M550 139 L550 124"/>
+  </g>
+  <!-- A ラベル -->
+  <g fill="#222">
+    <text x="335" y="108" text-anchor="end">③ トラッキングカメラ ×2 ✅</text>
+    <text x="335" y="162" text-anchor="end">⑧ ヒンジ＋フレキ配線 🟢</text>
+    <text x="335" y="236" text-anchor="end">⑨ マイク ×4 ✅（位置は 🟡）</text>
+    <text x="335" y="274" text-anchor="end">⑥ スピーカー（左右）✅</text>
+    <text x="335" y="324" text-anchor="end">⑩ USB-C 端子 🟡</text>
+    <text x="765" y="100">② 調光層（プリズムの外側）🟢</text>
+    <text x="765" y="186">⑦ X1S ＋ メイン基板 ✅（位置は 🟡）</text>
+    <text x="550" y="78" text-anchor="middle">④ RGBカメラ＋プライバシーLED ✅（位置は 🟡）</text>
+    <text x="550" y="152" text-anchor="middle">⑤ IMU 🟢</text>
+    <text x="550" y="180" text-anchor="middle">① マイクロOLED ＋ X Prism（左右）✅</text>
+    <text x="550" y="215" text-anchor="middle" fill="#666" font-size="12">グラス側に電池なし 🟢（給電は USB-C 5 V・最大 2 A）</text>
+  </g>
+
+  <!-- ================= B: 光学系 ================= -->
+  <text x="20" y="392" font-weight="600" fill="#222">B. 光学系の側面断面（片目・模式図）</text>
+  <!-- 目 -->
+  <circle cx="95" cy="560" r="24" fill="#fff" stroke="#333" stroke-width="2"/>
+  <ellipse cx="113" cy="560" rx="5" ry="10" fill="#333"/>
+  <text x="95" y="604" text-anchor="middle" fill="#333">目</text>
+  <!-- プリズム -->
+  <rect x="250" y="470" width="26" height="180" fill="#dfeaf5" stroke="#357" stroke-width="1.5"/>
+  <path d="M250 520 L276 494 M250 580 L276 554 M250 640 L276 614" stroke="#357" stroke-dasharray="4 3"/>
+  <!-- OLED / レンズ -->
+  <rect x="236" y="436" width="54" height="12" fill="#444" stroke="#111"/>
+  <ellipse cx="263" cy="459" rx="24" ry="6" fill="#cfeee6" stroke="#2f7d6b" stroke-dasharray="4 3"/>
+  <!-- 調光層 / 前面カバー -->
+  <rect x="296" y="470" width="6" height="180" fill="#5b7fd1"/>
+  <path d="M318 466 Q332 560 318 654" fill="none" stroke="#999" stroke-width="3"/>
+  <!-- 光路 -->
+  <path d="M263 448 L263 566 L123 561" fill="none" stroke="#e07b1a" stroke-width="2.5" marker-end="url(#ah-o)"/>
+  <path d="M495 584 L123 571" fill="none" stroke="#777" stroke-width="2" marker-end="url(#ah-g)"/>
+  <g stroke="#666" stroke-width="1" fill="none">
+    <path d="M336 506 L303 506"/>
+    <path d="M263 664 L263 652"/>
+  </g>
+  <g fill="#222">
+    <text x="300" y="446">マイクロOLED 1920×1200 ✅</text>
+    <text x="300" y="464">レンズ 🟡</text>
+    <text x="340" y="510">調光層（5段階）✅</text>
+    <text x="340" y="536" fill="#666" font-size="12">その外に前面カバー</text>
+    <text x="150" y="548" fill="#c2650f">表示の光</text>
+    <text x="400" y="604" fill="#666">外界の光</text>
+    <text x="263" y="680" text-anchor="middle">X Prism ✅（内部の反射面は 🟡）</text>
+    <text x="345" y="640">視野角 70°（対角）🟢</text>
+    <text x="345" y="659" fill="#555" font-size="12">水平 約61°・垂直 約41° 🟡</text>
+  </g>
+
+  <!-- ================= C: パック ================= -->
+  <text x="560" y="392" font-weight="600" fill="#222">C. コンピュートパックの断面（模式図）</text>
+  <rect x="620" y="455" width="380" height="140" rx="26" fill="#fff" stroke="#333" stroke-width="2.5"/>
+  <!-- ① タッチパッド / ② 指紋ボタン -->
+  <rect x="640" y="460" width="220" height="8" fill="#9aa3b2" stroke="#555"/>
+  <rect x="900" y="457" width="60" height="10" rx="4" fill="#d9dde3" stroke="#555"/>
+  <!-- ③ 電池 2セル -->
+  <rect x="635" y="478" width="165" height="50" rx="4" fill="#d9dde3" stroke="#555" stroke-width="1.5"/>
+  <rect x="635" y="532" width="165" height="50" rx="4" fill="#d9dde3" stroke="#555" stroke-width="1.5"/>
+  <!-- 基板 -->
+  <rect x="812" y="540" width="173" height="8" fill="#3f8f5a" stroke="#22553a"/>
+  <!-- ④ SoC -->
+  <rect x="825" y="524" width="60" height="16" fill="#444" stroke="#111"/>
+  <!-- ⑤ 放熱板 -->
+  <rect x="820" y="514" width="82" height="6" fill="#e9c98a" stroke="#9a7420" stroke-dasharray="6 4"/>
+  <!-- ⑥ ファン -->
+  <rect x="910" y="478" width="66" height="44" rx="4" fill="#eef1f5" stroke="#555"/>
+  <circle cx="943" cy="500" r="17" fill="#fff" stroke="#555"/>
+  <!-- ⑦ メモリ -->
+  <rect x="830" y="548" width="50" height="14" fill="#444" stroke="#111"/>
+  <!-- ⑧ USB-C -->
+  <rect x="990" y="550" width="14" height="11" fill="#d9dde3" stroke="#555"/>
+  <rect x="990" y="568" width="14" height="11" fill="#d9dde3" stroke="#555"/>
+  <!-- ⑨ 吸排気口 -->
+  <path d="M994 486 L1004 486 M994 494 L1004 494 M994 502 L1004 502 M994 510 L1004 510" stroke="#333" stroke-width="2"/>
+  <!-- ⑩ アンテナ -->
+  <path d="M627 487 L627 575" stroke="#b0543c" stroke-width="2.5" stroke-dasharray="6 4"/>
+
+  <!-- C 番号 -->
+  <g fill="#222" text-anchor="middle">
+    <text x="750" y="448">①</text>
+    <text x="930" y="448">②</text>
+    <text x="717" y="508">③ セル1</text>
+    <text x="717" y="562">セル2</text>
+    <text x="862" y="508">⑤</text>
+    <text x="943" y="505">⑥</text>
+    <text x="1020" y="570">⑧</text>
+    <text x="1020" y="503">⑨</text>
+    <text x="606" y="536">⑩</text>
+  </g>
+  <g fill="#fff" text-anchor="middle" font-size="11">
+    <text x="855" y="536">④</text>
+    <text x="855" y="559">⑦</text>
+  </g>
+  <!-- C 凡例 -->
+  <g fill="#222" font-size="12">
+    <text x="560" y="624">① タッチパッド ✅</text>
+    <text x="560" y="643">② 指紋・電源ボタン ✅</text>
+    <text x="560" y="662">③ 電池：2セル直列・34.84 Wh 🟢</text>
+    <text x="560" y="681">④ Snapdragon Reality Elite ✅</text>
+    <text x="560" y="700">⑤ 放熱板（ベイパーチャンバー等）🟡</text>
+    <text x="840" y="624">⑥ 冷却ファン ✅</text>
+    <text x="840" y="643">⑦ メモリ・UFS 4.0 ✅</text>
+    <text x="840" y="662">⑧ USB-C ×2 ✅</text>
+    <text x="840" y="681">⑨ 吸排気口 🟢</text>
+    <text x="840" y="700">⑩ アンテナ（Wi-Fi / BT / GNSS）🟡</text>
+  </g>
+
+  <!-- 全体の凡例 -->
+  <text x="550" y="735" text-anchor="middle" fill="#555" font-size="12">実線 = ✅確認済 / 🟢強い推定　破線 = 🟡推定　※ 部品の存在は公式仕様に基づく。位置・形・寸法は模式的な推定で、実測ではない</text>
+</svg>
