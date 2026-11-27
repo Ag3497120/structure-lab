@@ -65,7 +65,7 @@ Both are full L2 runs made from public information only, with no photo supplied.
 | Apple AirTag (1st generation) | [report](examples/airtag/airtag-structure-report.md) | [cross-section](examples/airtag/airtag-cross-section.svg) |
 | XREAL Aura (glasses + compute puck) | [report](examples/xreal-aura/xreal-aura-structure-report.md) | [three-view diagram](examples/xreal-aura/xreal-aura-structure.svg) |
 
-The XREAL Aura run shows how far the skill gets when no teardown exists: every component is confirmed from the official spec sheet, while placement is inferred and labelled as such. It also derives conclusions from the numbers, such as a two-cell series battery from 34.84 Wh ÷ 4.455 Ah = 7.82 V.
+The XREAL Aura run shows how far the skill gets when no teardown exists: most components are confirmed from the official spec sheet, while their placement is inferred and labelled as such. It also derives conclusions from the numbers, such as a two-cell series battery from 34.84 Wh ÷ 4.455 Ah = 7.82 V.
 
 ![Estimated structure of the XREAL Aura](examples/xreal-aura/xreal-aura-structure.svg)
 
